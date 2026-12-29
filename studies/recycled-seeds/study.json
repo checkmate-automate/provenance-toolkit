@@ -2,7 +2,7 @@
   "format": "recycled-seeds-ledger-v1",
   "title": "Recycled Seeds",
   "source": "Ashok Monks, Recycled seeds: provenance of Certicom’s elliptic-curve parameters, 21 December 2026. Author-supplied HTML.",
-  "source_sha256": "3f248a05ba744420815f4f80ac7acdb29a4b12b2a47b0b01486ddf69544e1d56",
+  "source_sha256": "59a2b27b41a48d644a9c809e59b23d67a89d176c031ce8c2654b308cc2674810",
   "scope": "Documentary audit of 108 role records against the supplied source tables and the printed manuscript. Exact values are compared as 20-byte strings. The other research experiments were not rerun.",
   "expected": {
     "Recorded occurrences": 108,
