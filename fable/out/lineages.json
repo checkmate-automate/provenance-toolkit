@@ -1,0 +1,323 @@
+{
+ "motifs": {
+  "16": [
+   {
+    "text": "4d696e676875615175",
+    "carriers": 87,
+    "bits": 4084.4
+   },
+   {
+    "text": "18e2b2cc85ecf1cc67ffa66c",
+    "carriers": 2,
+    "bits": 162.3
+   },
+   {
+    "text": "03727226fee987e96a11f",
+    "carriers": 2,
+    "bits": 137.3
+   },
+   {
+    "text": "e8b4864bc74",
+    "carriers": 4,
+    "bits": 123.2
+   },
+   {
+    "text": "c0fb15760860def1eef",
+    "carriers": 2,
+    "bits": 120.8
+   },
+   {
+    "text": "d52727640cfca6",
+    "carriers": 2,
+    "bits": 79.5
+   },
+   {
+    "text": "35fa24cbf4839",
+    "carriers": 2,
+    "bits": 71.3
+   },
+   {
+    "text": "a36ef3f72",
+    "carriers": 3,
+    "bits": 64.3
+   }
+  ],
+  "10": [
+   {
+    "text": "120304391871461646461466464667",
+    "carriers": 3,
+    "bits": 255.4
+   },
+   {
+    "text": "857892369562652652652356758119",
+    "carriers": 3,
+    "bits": 255.5
+   },
+   {
+    "text": "4940404004",
+    "carriers": 3,
+    "bits": 54.1
+   },
+   {
+    "text": "7255652165239",
+    "carriers": 2,
+    "bits": 51.5
+   },
+   {
+    "text": "32123000",
+    "carriers": 3,
+    "bits": 34.1
+   },
+   {
+    "text": "49494799",
+    "carriers": 3,
+    "bits": 34.1
+   },
+   {
+    "text": "2755521911",
+    "carriers": 2,
+    "bits": 31.4
+   }
+  ]
+ },
+ "groups": [
+  {
+   "motif": "4d696e676875615175",
+   "alphabet": 16,
+   "carriers": [
+    "Certicom Curves List / ECC2-109 / E",
+    "Certicom Curves List / ECC2-109 / P",
+    "Certicom Curves List / ECC2-109 / Q",
+    "Certicom Curves List / ECC2-131 / E",
+    "Certicom Curves List / ECC2-131 / P",
+    "Certicom Curves List / ECC2-131 / Q",
+    "Certicom Curves List / ECC2-163 / E",
+    "Certicom Curves List / ECC2-163 / P",
+    "Certicom Curves List / ECC2-163 / Q",
+    "Certicom Curves List / ECC2-191 / E",
+    "Certicom Curves List / ECC2-191 / P",
+    "Certicom Curves List / ECC2-191 / Q",
+    "Certicom Curves List / ECC2-238 / E",
+    "Certicom Curves List / ECC2-238 / P",
+    "Certicom Curves List / ECC2-238 / Q",
+    "Certicom Curves List / ECC2-353 / E",
+    "Certicom Curves List / ECC2-353 / P",
+    "Certicom Curves List / ECC2-353 / Q",
+    "Certicom Curves List / ECC2-79 / E",
+    "Certicom Curves List / ECC2-79 / P",
+    "Certicom Curves List / ECC2-79 / Q",
+    "Certicom Curves List / ECC2-89 / E",
+    "Certicom Curves List / ECC2-89 / P",
+    "Certicom Curves List / ECC2-89 / Q",
+    "Certicom Curves List / ECC2-97 / E",
+    "Certicom Curves List / ECC2-97 / P",
+    "Certicom Curves List / ECC2-97 / Q",
+    "Certicom Curves List / ECC2K-108 / P",
+    "Certicom Curves List / ECC2K-108 / Q",
+    "Certicom Curves List / ECC2K-130 / P",
+    "Certicom Curves List / ECC2K-130 / Q",
+    "Certicom Curves List / ECC2K-163 / P",
+    "Certicom Curves List / ECC2K-163 / Q",
+    "Certicom Curves List / ECC2K-238 / P",
+    "Certicom Curves List / ECC2K-238 / Q",
+    "Certicom Curves List / ECC2K-358 / P",
+    "Certicom Curves List / ECC2K-358 / Q",
+    "Certicom Curves List / ECC2K-95 / P",
+    "Certicom Curves List / ECC2K-95 / Q",
+    "Certicom Curves List / ECCp-109 / E",
+    "Certicom Curves List / ECCp-109 / P",
+    "Certicom Curves List / ECCp-109 / Q",
+    "Certicom Curves List / ECCp-131 / E",
+    "Certicom Curves List / ECCp-131 / P",
+    "Certicom Curves List / ECCp-131 / Q",
+    "Certicom Curves List / ECCp-163 / E",
+    "Certicom Curves List / ECCp-163 / P",
+    "Certicom Curves List / ECCp-163 / Q",
+    "Certicom Curves List / ECCp-191 / E",
+    "Certicom Curves List / ECCp-191 / P",
+    "Certicom Curves List / ECCp-191 / Q",
+    "Certicom Curves List / ECCp-239 / E",
+    "Certicom Curves List / ECCp-239 / P",
+    "Certicom Curves List / ECCp-239 / Q",
+    "Certicom Curves List / ECCp-359 / E",
+    "Certicom Curves List / ECCp-359 / P",
+    "Certicom Curves List / ECCp-359 / Q",
+    "Certicom Curves List / ECCp-79 / E",
+    "Certicom Curves List / ECCp-79 / P",
+    "Certicom Curves List / ECCp-79 / Q",
+    "Certicom Curves List / ECCp-89 / E",
+    "Certicom Curves List / ECCp-89 / P",
+    "Certicom Curves List / ECCp-89 / Q",
+    "Certicom Curves List / ECCp-97 / E",
+    "Certicom Curves List / ECCp-97 / P",
+    "Certicom Curves List / ECCp-97 / Q",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v1 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v2 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v3 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb191v1 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb191v2 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb191v3 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb239v1 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb239v2 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb239v3 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb359v1 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp112r1 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp112r2 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp128r1 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp128r2 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp160r1 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp160r2 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect113r1 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect113r2 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect131r1 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect131r2 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect163r1 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect193r1 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect193r2 / E",
+    "X9.62-1998 Annex J.4 / c2onb191v4 / E",
+    "X9.62-1998 Annex J.4 / c2onb191v5 / E",
+    "X9.62-1998 Annex J.4 / c2onb239v4 / E",
+    "X9.62-1998 Annex J.4 / c2onb239v5 / E"
+   ],
+   "documents": [
+    "Certicom Curves List",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163",
+    "X9.62-1998 Annex J.4"
+   ],
+   "bits": 4084.4,
+   "pair_adjusted": 49.4,
+   "padding": false,
+   "pairs_implied": true,
+   "flagged": true
+  }
+ ],
+ "constants": [],
+ "lineages": [
+  {
+   "channel": "hex",
+   "medoid": "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v1 / E",
+   "members": [
+    "Certicom Curves List / ECC2-163 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v1 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect113r2 / E"
+   ],
+   "splits": []
+  },
+  {
+   "channel": "hex",
+   "medoid": "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v3 / E",
+   "members": [
+    "Certicom Curves List / ECC2-79 / P",
+    "Certicom Curves List / ECC2K-95 / P",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v3 / E"
+   ],
+   "splits": []
+  },
+  {
+   "channel": "decimal",
+   "medoid": "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb359v1 / E",
+   "members": [
+    "Certicom Curves List / ECC2-353 / E",
+    "Certicom Curves List / ECC2-97 / E",
+    "OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb359v1 / E"
+   ],
+   "splits": []
+  },
+  {
+   "channel": "decimal",
+   "medoid": "Certicom Curves List / ECC2K-163 / P",
+   "members": [
+    "Certicom Curves List / ECC2-109 / E",
+    "Certicom Curves List / ECC2K-163 / P",
+    "Certicom Curves List / ECC2K-95 / Q"
+   ],
+   "splits": []
+  },
+  {
+   "channel": "hex",
+   "medoid": "Certicom Curves List / ECC2-109 / P",
+   "members": [
+    "Certicom Curves List / ECC2-109 / P",
+    "Certicom Curves List / ECC2-353 / P",
+    "Certicom Curves List / ECC2K-108 / P"
+   ],
+   "splits": []
+  },
+  {
+   "channel": "hex",
+   "medoid": "Certicom Curves List / ECC2-109 / Q",
+   "members": [
+    "Certicom Curves List / ECC2-109 / Q",
+    "Certicom Curves List / ECC2-353 / Q",
+    "Certicom Curves List / ECC2K-108 / Q",
+    "Certicom Curves List / ECC2K-358 / Q"
+   ],
+   "splits": []
+  },
+  {
+   "channel": "decimal",
+   "medoid": "GEC 2 / 2.1 / secp160r1 / p. 2 / dU",
+   "members": [
+    "GEC 2 / 2.1 / secp160r1 / p. 2 / dU",
+    "GEC 2 / 4.1 / secp160r1 / p. 44 / dU",
+    "GEC 2 / 5.1 / secp160r1 / p. 59 / d1;U",
+    "X9.63 / Annex J / secp160r1 / U private key"
+   ],
+   "splits": []
+  },
+  {
+   "channel": "decimal",
+   "medoid": "GEC 2 / 2.2 / sect163k1 / p. 8 / dU",
+   "members": [
+    "GEC 2 / 2.2 / sect163k1 / p. 8 / dU",
+    "GEC 2 / 4.2 / sect163k1 / p. 49 / dU",
+    "GEC 2 / 4.3 / sect163k1 / p. 54 / dU",
+    "GEC 2 / 5.2 / sect163k1 / p. 68 / d1;U",
+    "X9.63 / Annex J / sect163k1 / U private key"
+   ],
+   "splits": []
+  },
+  {
+   "channel": "decimal",
+   "medoid": "GEC 2 / 2.2 / sect163k1 / p. 9 / k",
+   "members": [
+    "GEC 2 / 2.2 / sect163k1 / p. 9 / k",
+    "GEC 2 / 3.2 / sect163k1 / p. 26 / k",
+    "GEC 2 / 3.3 / sect163k1 / p. 35 / k"
+   ],
+   "splits": []
+  },
+  {
+   "channel": "decimal",
+   "medoid": "GEC 2 / 3.1 / secp160r1 / p. 15 / dV",
+   "members": [
+    "GEC 2 / 3.1 / secp160r1 / p. 15 / dV",
+    "GEC 2 / 4.1 / secp160r1 / p. 45 / dV",
+    "GEC 2 / 5.1 / secp160r1 / p. 61 / d1;V",
+    "X9.63 / Annex J / secp160r1 / V private key"
+   ],
+   "splits": []
+  },
+  {
+   "channel": "decimal",
+   "medoid": "GEC 2 / 3.2 / sect163k1 / p. 25 / dV",
+   "members": [
+    "GEC 2 / 3.2 / sect163k1 / p. 25 / dV",
+    "GEC 2 / 3.3 / sect163k1 / p. 34 / dV",
+    "GEC 2 / 4.2 / sect163k1 / p. 50 / dV",
+    "GEC 2 / 4.3 / sect163k1 / p. 55 / dV",
+    "GEC 2 / 5.2 / sect163k1 / p. 70 / d1;V",
+    "X9.63 / Annex J / sect163k1 / V private key"
+   ],
+   "splits": []
+  }
+ ],
+ "hypotheses": {
+  "pairs-16": 24180,
+  "pairs-10": 8930,
+  "value-relations": 73909,
+  "derivations": 784381,
+  "near-pairs": 62750,
+  "constants": 251
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Forward verification",
+  "format": "mechanism-v1",
+  "source": "Public test vectors only. Agreement checks the stated transformation, not the historical origin of the inputs.",
+  "documents": {
+    "X9.62 draft": "Annex J e fields from Recycled Secrets a029572. Reference message abc from RFC 3174 section 7.3. https://www.rfc-editor.org/rfc/rfc3174.txt",
+    "RFC 5869": "HKDF, Appendix A. https://www.rfc-editor.org/rfc/rfc5869.html#appendix-A"
+  },
+  "source_sha256": "72f14cba445b69afb51bbfc4be91d2aace1cc159215fc53608719dc63463eb7a"
+}

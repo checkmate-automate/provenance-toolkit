@@ -1,0 +1,10 @@
+{
+  "title": "Certicom ECC Challenge archive",
+  "format": "certicom-archive-v1",
+  "source_sha256": "2d9acac4a368d37a08852611c9054d02c48eed7ecce607c11397a247a6983ad8",
+  "source": "Historical snapshot. Only answers published in section 6.1 of the 2009 report are replayed.",
+  "documents": {
+    "Curves List": "https://certicom.com/en/curves-list",
+    "Report 6.1": "https://www.certicom.com/content/dam/certicom/images/pdfs/challenge-2009.pdf"
+  }
+}

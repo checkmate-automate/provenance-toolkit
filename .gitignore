@@ -1,0 +1,25 @@
+/build/
+/dist/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+
+# Clone created by `provenance_scan.py --clone`
+/std-curves/
+
+# Superseded local copies, kept on disk only. The mechanism module's
+# mechanisms.py, its regression test and its README section are merged into
+# provenance/, tests/ and README.md; the rest of it predates the current
+# package and is not carried here.
+/provenance-mechanism-module/
+/provenance-mechanism-module.zip
+/Provenance - Copy/
+
+# Editor and OS leftovers
+*.tmp
+~$*
+.DS_Store
+Thumbs.db

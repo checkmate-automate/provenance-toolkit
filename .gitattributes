@@ -1,0 +1,6 @@
+* text=auto eol=lf
+studies/recycled-secrets/snapshot/** -text
+studies/recycled-secrets/manifest.json -text
+studies/recycled-seeds/manuscript.html -text
+studies/recycled-seeds/data/** -text
+studies/forward-verification/vectors.json -text

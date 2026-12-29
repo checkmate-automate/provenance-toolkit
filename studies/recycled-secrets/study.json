@@ -1,0 +1,23 @@
+{
+  "title": "Recycled Secrets",
+  "format": "recycled-secrets-v1",
+  "source": "https://github.com/checkmate-automate/recycled-scalars/tree/a029572d7497910349d6acd6316b1a5476d1a4a6",
+  "documents": {
+    "X9.62": "20 September 1998 working draft, Annex J",
+    "ISO 14888-3": "1998, Annex E.3",
+    "GEC 2": "Certicom v0.3, September 1999, sections 2–5",
+    "X9.63": "2001, Annex J"
+  },
+  "expected": {
+    "Documents": 4,
+    "Recorded occurrences": 150,
+    "Distinct values": 18,
+    "GEC 2 equal pairs": 26,
+    "ISO identities": 4,
+    "X9.63 shared values": 8,
+    "X9.63 mentions": 114,
+    "Signature equations": 6,
+    "Public points": 24,
+    "Review rows": 42
+  }
+}

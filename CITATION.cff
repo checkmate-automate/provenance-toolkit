@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Provenance toolkit: reproducible checks for published worked examples"
+abstract: "An offline Python toolkit for checking and documenting the provenance of published worked examples. A study declares a source catalogue, observations, validation rules and reproducible outputs; the suite verifies digests, re-executes archived research scripts in a temporary copy and compares their outputs, and reports observed, verified, inferred and unresolved evidence separately. Includes four studies, a generation-mechanism battery for 160-bit seeds, and a standard-library-only redesign that models a value as generator(state) rather than as an opaque string."
+type: software
+authors:
+  - family-names: Monks
+    given-names: Ashok
+license: MIT
+repository-code: "https://github.com/checkmate-automate/provenance-toolkit"
+date-released: 2026-12-29
+keywords:
+  - provenance
+  - reproducibility
+  - elliptic curve cryptography
+  - worked examples
+  - test vectors
+  - standards
+  - pseudorandom number generators
+  - lrand48

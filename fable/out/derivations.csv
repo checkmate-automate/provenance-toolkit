@@ -1,0 +1,122 @@
+procedure,source,target,bits,adjusted,flagged,detail
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp521r1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp521r1 / b,521.0,501.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=521"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp384r1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp384r1 / b,384.0,364.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=384"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb359v1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb359v1 / b,359.0,339.4,True,"b == SHA-1 chain of seed, m=359"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb359v1 / E,Certicom Curves List / ECC2-353 / b,359.0,339.4,True,"b == SHA-1 chain of seed, m=359"
+x962-binary,Certicom Curves List / ECC2-353 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb359v1 / b,359.0,339.4,True,"b == SHA-1 chain of seed, m=359"
+x962-binary,Certicom Curves List / ECC2-353 / E,Certicom Curves List / ECC2-353 / b,359.0,339.4,True,"b == SHA-1 chain of seed, m=359"
+x962-binary,Certicom Curves List / ECC2-353 / P,Certicom Curves List / ECC2-353 / Px,359.0,339.4,True,SHA-1 chain of seed to 360 bits
+x962-prime,Certicom Curves List / ECC2-353 / Q,Certicom Curves List / ECC2-353 / Qx,359.0,339.4,True,SHA-1 chain of seed to 360 bits
+x962-binary,Certicom Curves List / ECC2K-358 / P,Certicom Curves List / ECC2K-358 / Px,359.0,339.4,True,SHA-1 chain of seed to 360 bits
+x962-prime,Certicom Curves List / ECC2K-358 / Q,Certicom Curves List / ECC2K-358 / Qx,359.0,339.4,True,SHA-1 chain of seed to 360 bits
+x962-prime,Certicom Curves List / ECCp-359 / P,Certicom Curves List / ECCp-359 / Px,359.0,339.4,True,SHA-1 chain of seed to 360 bits
+x962-binary,Certicom Curves List / ECCp-359 / Q,Certicom Curves List / ECCp-359 / Qx,359.0,339.4,True,SHA-1 chain of seed to 360 bits
+x962-prime,Certicom Curves List / ECCp-359 / E,Certicom Curves List / ECCp-359 / r,358.0,338.4,True,"published r == SHA-1 chain of seed, t=359"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / prime256v1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / prime256v1 / b,256.0,236.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=256"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / prime239v1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / prime239v1 / b,239.0,219.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=239"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / prime239v2 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / prime239v2 / b,239.0,219.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=239"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / prime239v3 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / prime239v3 / b,239.0,219.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=239"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb239v1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb239v1 / b,239.0,219.4,True,"b == SHA-1 chain of seed, m=239"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb239v1 / E,Certicom Curves List / ECC2-238 / b,239.0,219.4,True,"b == SHA-1 chain of seed, m=239"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb239v2 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb239v2 / b,239.0,219.4,True,"b == SHA-1 chain of seed, m=239"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb239v3 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb239v3 / b,239.0,219.4,True,"b == SHA-1 chain of seed, m=239"
+x962-binary,X9.62-1998 Annex J.4 / c2onb239v4 / E,X9.62-1998 Annex J.4 / c2onb239v4 / b,239.0,219.4,True,"b == SHA-1 chain of seed, m=239"
+x962-binary,X9.62-1998 Annex J.4 / c2onb239v5 / E,X9.62-1998 Annex J.4 / c2onb239v5 / b,239.0,219.4,True,"b == SHA-1 chain of seed, m=239"
+x962-binary,Certicom Curves List / ECC2-238 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb239v1 / b,239.0,219.4,True,"b == SHA-1 chain of seed, m=239"
+x962-binary,Certicom Curves List / ECC2-238 / E,Certicom Curves List / ECC2-238 / b,239.0,219.4,True,"b == SHA-1 chain of seed, m=239"
+x962-prime,Certicom Curves List / ECC2-238 / P,Certicom Curves List / ECC2-238 / Px,239.0,219.4,True,SHA-1 chain of seed to 240 bits
+x962-binary,Certicom Curves List / ECC2-238 / Q,Certicom Curves List / ECC2-238 / Qx,239.0,219.4,True,SHA-1 chain of seed to 240 bits
+x962-prime,Certicom Curves List / ECC2K-238 / P,Certicom Curves List / ECC2K-238 / Px,239.0,219.4,True,SHA-1 chain of seed to 240 bits
+x962-prime,Certicom Curves List / ECC2K-238 / Q,Certicom Curves List / ECC2K-238 / Qx,239.0,219.4,True,SHA-1 chain of seed to 240 bits
+x962-binary,Certicom Curves List / ECCp-239 / Q,Certicom Curves List / ECCp-239 / Qx,239.0,219.4,True,SHA-1 chain of seed to 240 bits
+x962-prime,Certicom Curves List / ECCp-239 / E,Certicom Curves List / ECCp-239 / r,238.0,218.4,True,"published r == SHA-1 chain of seed, t=239"
+x962-prime,Certicom Curves List / ECCp-239 / P,Certicom Curves List / ECCp-239 / Px,238.0,218.4,True,"Px == SHA-1 chain of seed, 239 bits"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp224r1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp224r1 / b,224.0,204.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=224"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp224r1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / wap-wsg-idm-ecid-wtls12 / b,224.0,204.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=224"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect193r1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect193r1 / b,193.0,173.4,True,"b == SHA-1 chain of seed, m=193"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect193r2 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect193r2 / b,193.0,173.4,True,"b == SHA-1 chain of seed, m=193"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / prime192v1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / prime192v1 / b,192.0,172.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=192"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / prime192v2 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / prime192v2 / b,192.0,172.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=192"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / prime192v3 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / prime192v3 / b,192.0,172.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=192"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb191v1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb191v1 / b,191.0,171.4,True,"b == SHA-1 chain of seed, m=191"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb191v1 / E,Certicom Curves List / ECC2-191 / b,191.0,171.4,True,"b == SHA-1 chain of seed, m=191"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb191v2 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb191v2 / b,191.0,171.4,True,"b == SHA-1 chain of seed, m=191"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb191v3 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb191v3 / b,191.0,171.4,True,"b == SHA-1 chain of seed, m=191"
+x962-binary,X9.62-1998 Annex J.4 / c2onb191v4 / E,X9.62-1998 Annex J.4 / c2onb191v4 / b,191.0,171.4,True,"b == SHA-1 chain of seed, m=191"
+x962-binary,X9.62-1998 Annex J.4 / c2onb191v5 / E,X9.62-1998 Annex J.4 / c2onb191v5 / b,191.0,171.4,True,"b == SHA-1 chain of seed, m=191"
+x962-binary,Certicom Curves List / ECC2-191 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2tnb191v1 / b,191.0,171.4,True,"b == SHA-1 chain of seed, m=191"
+x962-binary,Certicom Curves List / ECC2-191 / E,Certicom Curves List / ECC2-191 / b,191.0,171.4,True,"b == SHA-1 chain of seed, m=191"
+x962-prime,Certicom Curves List / ECC2-191 / P,Certicom Curves List / ECC2-191 / Px,191.0,171.4,True,SHA-1 chain of seed to 192 bits
+x962-binary,Certicom Curves List / ECC2-191 / Q,Certicom Curves List / ECC2-191 / Qx,191.0,171.4,True,SHA-1 chain of seed to 192 bits
+x962-prime,Certicom Curves List / ECCp-191 / E,Certicom Curves List / ECCp-191 / r,190.0,170.4,True,"published r == SHA-1 chain of seed, t=191"
+x962-prime,Certicom Curves List / ECCp-191 / P,Certicom Curves List / ECCp-191 / Px,190.0,170.4,True,"Px == SHA-1 chain of seed, 191 bits"
+x962-prime,Certicom Curves List / ECCp-191 / Q,Certicom Curves List / ECCp-191 / Qx,190.0,170.4,True,"Qx == SHA-1 chain of seed, 191 bits"
+x962-binary,Certicom Curves List / ECCp-163 / Q,Certicom Curves List / ECCp-163 / Qx,167.0,147.4,True,SHA-1 chain of seed to 168 bits
+x962-prime,Certicom Curves List / ECC2K-163 / Q,Certicom Curves List / ECC2K-163 / Qx,165.0,145.4,True,SHA-1 chain of seed to 166 bits
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v1 / b,163.0,143.4,True,"b == SHA-1 chain of seed, m=163"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / wap-wsg-idm-ecid-wtls5 / b,163.0,143.4,True,"b == SHA-1 chain of seed, m=163"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v1 / E,Certicom Curves List / ECC2-163 / b,163.0,143.4,True,"b == SHA-1 chain of seed, m=163"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v2 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v2 / b,163.0,143.4,True,"b == SHA-1 chain of seed, m=163"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v3 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v3 / b,163.0,143.4,True,"b == SHA-1 chain of seed, m=163"
+x962-binary,Certicom Curves List / ECC2K-95 / P,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v3 / b,163.0,143.4,True,"b == SHA-1 chain of seed, m=163"
+x962-prime,Certicom Curves List / ECC2-109 / E,Certicom Curves List / ECC2K-163 / Px,163.0,143.4,True,SHA-1 chain of seed to 164 bits
+x962-binary,Certicom Curves List / ECC2-163 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v1 / b,163.0,143.4,True,"b == SHA-1 chain of seed, m=163"
+x962-binary,Certicom Curves List / ECC2-163 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / wap-wsg-idm-ecid-wtls5 / b,163.0,143.4,True,"b == SHA-1 chain of seed, m=163"
+x962-binary,Certicom Curves List / ECC2-163 / E,Certicom Curves List / ECC2-163 / b,163.0,143.4,True,"b == SHA-1 chain of seed, m=163"
+x962-prime,Certicom Curves List / ECC2-163 / P,Certicom Curves List / ECC2-163 / Px,163.0,143.4,True,SHA-1 chain of seed to 164 bits
+x962-prime,Certicom Curves List / ECC2-163 / Q,Certicom Curves List / ECC2-163 / Qx,163.0,143.4,True,SHA-1 chain of seed to 164 bits
+x962-prime,Certicom Curves List / ECC2K-163 / P,Certicom Curves List / ECC2K-163 / Px,163.0,143.4,True,SHA-1 chain of seed to 164 bits
+x962-prime,Certicom Curves List / ECCp-163 / E,Certicom Curves List / ECCp-163 / r,162.0,142.4,True,"published r == SHA-1 chain of seed, t=163"
+x962-prime,Certicom Curves List / ECCp-163 / P,Certicom Curves List / ECCp-163 / Px,162.0,142.4,True,"Px == SHA-1 chain of seed, 163 bits"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp160r1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp160r1 / b,160.0,140.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=160"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp160r2 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp160r2 / b,160.0,140.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=160"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp160r2 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / wap-wsg-idm-ecid-wtls7 / b,160.0,140.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=160"
+truncate[low 157],Certicom Curves List / ECCp-79 / Q,Certicom Curves List / ECCp-191 / P,157.0,137.4,True,low 157 bits of X
+x962-prime,Certicom Curves List / ECC2-131 / P,Certicom Curves List / ECC2-131 / Px,132.0,112.4,True,SHA-1 chain of seed to 133 bits
+x962-prime,Certicom Curves List / ECC2K-130 / P,Certicom Curves List / ECC2K-130 / Px,132.0,112.4,True,SHA-1 chain of seed to 133 bits
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect131r1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect131r1 / b,131.0,111.4,True,"b == SHA-1 chain of seed, m=131"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect131r2 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect131r2 / b,131.0,111.4,True,"b == SHA-1 chain of seed, m=131"
+x962-binary,Certicom Curves List / ECC2-131 / E,Certicom Curves List / ECC2-131 / b,131.0,111.4,True,"b == SHA-1 chain of seed, m=131"
+x962-prime,Certicom Curves List / ECC2-131 / Q,Certicom Curves List / ECC2-131 / Qx,131.0,111.4,True,SHA-1 chain of seed to 132 bits
+x962-prime,Certicom Curves List / ECC2K-130 / Q,Certicom Curves List / ECC2K-130 / Qx,131.0,111.4,True,SHA-1 chain of seed to 132 bits
+x962-prime,Certicom Curves List / ECCp-131 / P,Certicom Curves List / ECCp-131 / Px,131.0,111.4,True,SHA-1 chain of seed to 132 bits
+x962-prime,Certicom Curves List / ECCp-131 / E,Certicom Curves List / ECCp-131 / r,130.0,110.4,True,"published r == SHA-1 chain of seed, t=131"
+x962-prime,Certicom Curves List / ECCp-131 / Q,Certicom Curves List / ECCp-131 / Qx,130.0,110.4,True,"Qx == SHA-1 chain of seed, 131 bits"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp128r1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp128r1 / b,128.0,108.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=128"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp128r2 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp128r2 / b,128.0,108.4,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=128"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect113r1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect113r1 / b,113.0,93.4,True,"b == SHA-1 chain of seed, m=113"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect113r1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / wap-wsg-idm-ecid-wtls4 / b,113.0,93.4,True,"b == SHA-1 chain of seed, m=113"
+x962-binary,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect113r2 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / sect113r2 / b,113.0,93.4,True,"b == SHA-1 chain of seed, m=113"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp112r1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp112r1 / b,111.8,92.2,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=112"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp112r1 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / wap-wsg-idm-ecid-wtls6 / b,111.8,92.2,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=112"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp112r2 / E,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / secp112r2 / b,111.8,92.2,True,"b^2*r == a^3 mod p with r = SHA-1 chain, t=112"
+x962-prime,Certicom Curves List / ECCp-109 / P,Certicom Curves List / ECCp-109 / Px,110.0,90.4,True,SHA-1 chain of seed to 111 bits
+x962-prime,Certicom Curves List / ECCp-109 / Q,Certicom Curves List / ECCp-109 / Qx,110.0,90.4,True,SHA-1 chain of seed to 111 bits
+x962-binary,Certicom Curves List / ECC2-109 / E,Certicom Curves List / ECC2-109 / b,109.0,89.4,True,"b == SHA-1 chain of seed, m=109"
+x962-prime,Certicom Curves List / ECC2-109 / P,Certicom Curves List / ECC2-109 / Px,109.0,89.4,True,SHA-1 chain of seed to 110 bits
+x962-prime,Certicom Curves List / ECC2-109 / Q,Certicom Curves List / ECC2-109 / Qx,109.0,89.4,True,SHA-1 chain of seed to 110 bits
+x962-prime,Certicom Curves List / ECC2K-108 / P,Certicom Curves List / ECC2K-108 / Px,109.0,89.4,True,SHA-1 chain of seed to 110 bits
+x962-prime,Certicom Curves List / ECC2K-108 / Q,Certicom Curves List / ECC2K-108 / Qx,109.0,89.4,True,SHA-1 chain of seed to 110 bits
+x962-binary,Certicom Curves List / ECC2K-163 / P,Certicom Curves List / ECC2-109 / b,109.0,89.4,True,"b == SHA-1 chain of seed, m=109"
+x962-prime,Certicom Curves List / ECCp-109 / E,Certicom Curves List / ECCp-109 / r,108.0,88.4,True,"published r == SHA-1 chain of seed, t=109"
+x962-prime,OpenSSL 3.5.5 / SEC 2 v1 supplemental B-163 / c2pnb163v3 / E,Certicom Curves List / ECC2K-95 / Px,100.0,80.4,True,SHA-1 chain of seed to 101 bits
+x962-prime,Certicom Curves List / ECC2-97 / P,Certicom Curves List / ECC2-97 / Px,100.0,80.4,True,SHA-1 chain of seed to 101 bits
+x962-prime,Certicom Curves List / ECC2-97 / Q,Certicom Curves List / ECC2-97 / Qx,100.0,80.4,True,SHA-1 chain of seed to 101 bits
+x962-prime,Certicom Curves List / ECC2K-95 / P,Certicom Curves List / ECC2K-95 / Px,100.0,80.4,True,SHA-1 chain of seed to 101 bits
+x962-binary,Certicom Curves List / ECC2-97 / E,Certicom Curves List / ECC2-97 / b,97.0,77.4,True,"b == SHA-1 chain of seed, m=97"
+x962-prime,Certicom Curves List / ECC2K-95 / Q,Certicom Curves List / ECC2K-95 / Qx,97.0,77.4,True,SHA-1 chain of seed to 98 bits
+x962-prime,Certicom Curves List / ECCp-97 / P,Certicom Curves List / ECCp-97 / Px,97.0,77.4,True,SHA-1 chain of seed to 98 bits
+x962-prime,Certicom Curves List / ECCp-97 / E,Certicom Curves List / ECCp-97 / r,96.0,76.4,True,"published r == SHA-1 chain of seed, t=97"
+x962-prime,Certicom Curves List / ECCp-97 / Q,Certicom Curves List / ECCp-97 / Qx,96.0,76.4,True,"Qx == SHA-1 chain of seed, 97 bits"
+x962-prime,Certicom Curves List / ECC2-89 / Q,Certicom Curves List / ECC2-89 / Qx,91.0,71.4,True,SHA-1 chain of seed to 92 bits
+x962-prime,Certicom Curves List / ECCp-89 / Q,Certicom Curves List / ECCp-89 / Qx,90.0,70.4,True,SHA-1 chain of seed to 91 bits
+x962-binary,Certicom Curves List / ECC2-89 / E,Certicom Curves List / ECC2-89 / b,89.0,69.4,True,"b == SHA-1 chain of seed, m=89"
+x962-prime,Certicom Curves List / ECC2-89 / P,Certicom Curves List / ECC2-89 / Px,89.0,69.4,True,SHA-1 chain of seed to 90 bits
+x962-prime,Certicom Curves List / ECCp-89 / E,Certicom Curves List / ECCp-89 / r,88.0,68.4,True,"published r == SHA-1 chain of seed, t=89"
+x962-prime,Certicom Curves List / ECCp-89 / P,Certicom Curves List / ECCp-89 / Px,88.0,68.4,True,"Px == SHA-1 chain of seed, 89 bits"
+sha1(bytes)[low 80],Certicom Curves List / ECC2-79 / P,Certicom Curves List / ECC2-79 / Px,80.0,60.4,True,low 80 bits
+sha1(bytes)[low 80],Certicom Curves List / ECC2-79 / Q,Certicom Curves List / ECC2-79 / Qx,80.0,60.4,True,low 80 bits
+x962-binary,Certicom Curves List / ECC2-79 / E,Certicom Curves List / ECC2-79 / b,79.0,59.4,True,"b == SHA-1 chain of seed, m=79"
+x962-prime,Certicom Curves List / ECCp-79 / E,Certicom Curves List / ECCp-79 / r,78.0,58.4,True,"published r == SHA-1 chain of seed, t=79"
+x962-prime,Certicom Curves List / ECCp-79 / P,Certicom Curves List / ECCp-79 / Px,78.0,58.4,True,"Px == SHA-1 chain of seed, 79 bits"
+x962-prime,Certicom Curves List / ECCp-79 / Q,Certicom Curves List / ECCp-79 / Qx,78.0,58.4,True,"Qx == SHA-1 chain of seed, 79 bits"
